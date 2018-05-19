@@ -1,0 +1,1 @@
+_This Ownice C600 (C500+ series) comes without proper manual(wiring diagram and colors does not correspond) and almost no documentation. Most of info I had to get from Aliexpress seller or find on the internet. Main purpose of this page is to store for the future, what I had to change in device configuration or in wiring._
