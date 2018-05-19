@@ -23,3 +23,7 @@ Please **DO NOT CUT** any wire, instead of it connect power cable of reverse cam
 
 ## OEM Amplifier
 I had problem with running OEM amplifier with other similar device, but this one works without any modification with it. 
+
+# Original FAKE schema
+I didn't want to put it here, because it does not correspond to real scheme, but if anybody needs to look, what can be connected, look\
+<img src="https://github.com/tomjohn9/OwniceC600/blob/master/pictures/fakeschema.jpg" width="400px"/>
