@@ -26,4 +26,4 @@ I had problem with running OEM amplifier with other similar device, but this one
 
 # Original FAKE schema
 I didn't want to put it here, because it does not correspond to real scheme, but if anybody needs to look, what can be connected, look\
-<img src="https://github.com/tomjohn9/OwniceC600/blob/master/pictures/fakeschema.jpg" width="400px"/>
+<img style="    transform: rotate(270deg)" src="https://github.com/tomjohn9/OwniceC600/blob/master/pictures/fakeschema.jpg" width="400px"/>
